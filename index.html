@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio | Cyrus T. Tevar</title>
+    <title>Cyrus T. Tevar | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <nav>
-        <div class="logo">MyPortfolio</div>
+        <a href="#home" class="logo">MyPortfolio</a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
         <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Me</a></li>
+            <li><a href="#about">About</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
@@ -21,146 +21,124 @@
         </ul>
     </nav>
 
-    <section id="home" class="hero">
+    <header id="home" class="hero">
+        <div class="hero-image">
+            <img src="profile.jpg" alt="Cyrus T. Tevar">
+        </div>
         <div class="hero-content">
-            <h1>Hi, I'm Cyrus T. Tevar</h1>
+            <h1>Hi, I'm <span>Cyrus T. Tevar</span></h1>
             <p>BS Computer Science Student | Aspiring Software Engineer</p>
             <a href="#about" class="btn">Learn More About Me</a>
+            <a href="#contact" class="btn outline">Contact Me</a>
         </div>
-        <div class="hero-image">
-            <img src="profile.jpg" alt="Profile Picture">
-        </div>
-    </section>
+    </header>
 
-    <section id="about" class="about">
-        <h2>About Me</h2>
-        <p>Hello, my name is Cyrus T. Tevar. I am 20 years old and currently a second-year college student pursuing a Bachelor of Science in Computer Science at Catanduanes State University.</p>
-        <p>Programming is not just a requirement for me. It is something I truly enjoy doing. I like the challenge of solving problems and figuring out how things work behind the screen. Every new lesson is a chance to learn something useful and improve my skills one step at a time.</p>
-        <p>I also believe that knowledge grows when shared. I enjoy helping others who are also learning, because we do better when we help each other. Someday, I hope to become a skilled professional who can build meaningful solutions and contribute to the technology that shapes our world.</p>
-    </section>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello, my name is Cyrus T. Tevar. I am 20 years old and currently a second-year college student pursuing a Bachelor of Science in Computer Science at Catanduanes State University.</p>
+            <p>Programming is not just a requirement for me. It is something I truly enjoy doing. I like the challenge of solving problems and figuring out how things work behind the screen. Every new lesson is a chance to learn something useful and improve my skills one step at a time.</p>
+            <p>I also believe that knowledge grows when shared. I enjoy helping others who are also learning, because we do better when we help each other. Someday, I hope to become a skilled professional who can build meaningful solutions and contribute to the technology that shapes our world.</p>
+        </section>
 
-    <section id="education" class="education">
-        <h2>Education</h2>
-        <div class="edu-item">
-            <h3>Catanduanes State University</h3>
-            <p>Second Year College</p>
-            <p>Bachelor of Science in Computer Science</p>
-        </div>
-    </section>
-
-    <section id="skills" class="skills">
-        <h2>My Skills</h2>
-        <div class="skill-category">
-            <h4>Programming Languages</h4>
-            <p>C, C++, Java</p>
-        </div>
-        <div class="skill-category">
-            <h4>Web Development</h4>
-            <p>HTML, CSS, JavaScript</p>
-        </div>
-        <div class="skill-category">
-            <h4>Tools</h4>
-            <p>GitHub, Online GDB, Figma, Canva, Firebase Console, Netlify</p>
-        </div>
-        <div class="skill-category">
-            <h4>Other Skills</h4>
-            <p>Problem Solving, Logic and Algorithms, Critical Thinking</p>
-        </div>
-    </section>
-
-    <section id="projects" class="projects">
-        <h2>My Projects</h2>
-        <div class="project-item">
-            <h3>Personal Portfolio Website</h3>
-            <p>This website itself is my first major project. I built it from scratch using HTML for structure, CSS for design, and basic JavaScript for some interactive features. It works well on phones and computers alike.</p>
-            <div class="project-links">
-                <a href="https://cyrustevar7-hub.github.io/CyrusTevar.github.io/" target="_blank">Live Site</a>
-                <a href="https://github.com/CyrusTevar/CyrusTevar.github.io" target="_blank">GitHub Code</a>
+        <section id="education">
+            <h2>Education</h2>
+            <div class="card">
+                <h3>Catanduanes State University</h3>
+                <p>Bachelor of Science in Computer Science</p>
+                <p>Second Year College</p>
             </div>
-        </div>
-        <div class="project-item">
-            <h3>C++ and Java Programs</h3>
-            <p>Throughout my programming courses, I have created various console-based programs and small applications. These helped me understand logic, data structures, and how to write clean code.</p>
-            <div class="project-links">
-                <a href="https://github.com/CyrusTevar" target="_blank">View on GitHub</a>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="hobbies" class="hobbies">
-        <h2>My Hobbies</h2>
-        <ul>
-            <li>Playing Basketball</li>
-            <li>Weightlifting</li>
-            <li>Studying</li>
-            <li>Coding and Programming</li>
-        </ul>
-    </section>
+        <section id="skills">
+            <h2>My Skills</h2>
+            <div class="grid">
+                <div class="card"><h3>Programming Languages</h3><p>C, C++, Java</p></div>
+                <div class="card"><h3>Web Development</h3><p>HTML, CSS, JavaScript</p></div>
+                <div class="card"><h3>Tools</h3><p>GitHub, Online GDB, Figma, Canva, Firebase Console, Netlify</p></div>
+                <div class="card"><h3>Other Skills</h3><p>Problem Solving, Logic and Algorithms, Critical Thinking</p></div>
+            </div>
+        </section>
 
-    <section id="goals" class="goals">
-        <h2>My Goals</h2>
-        <ul>
-            <li>To become a Software Engineer</li>
-            <li>To make my family proud</li>
-            <li>To build a stable career</li>
-            <li>To help and support my family in the future</li>
-        </ul>
-    </section>
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>This website is my first major project. I built it using HTML for structure, CSS for design, and basic JavaScript for interactive features. It is designed for phones and computers.</p>
+                    <div class="project-links">
+                        <a href="https://cyrustevar7-hub.github.io/CyrusTevar.github.io/" target="_blank" rel="noopener">Live Site</a>
+                        <a href="https://github.com/CyrusTevar/CyrusTevar.github.io" target="_blank" rel="noopener">GitHub Code</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>C++ and Java Programs</h3>
+                    <p>Throughout my programming courses, I have created various console-based programs and small applications. These helped me understand logic, data structures, and how to write clean code.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/CyrusTevar" target="_blank" rel="noopener">View on GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <section id="contact" class="contact">
-        <h2>Get In Touch</h2>
-        <p>If you wish to connect or collaborate, feel free to reach out.</p>
-        <div class="contact-info">
-            <p><strong>Name / FB:</strong> Cyrus T. Tevar</p>
-            <p><strong>Email:</strong> cyrustevar7@gmail.com</p>
-            <p><strong>Phone:</strong> 09707896530</p>
-            <p><strong>GitHub:</strong> github.com/CyrusTevar</p>
-        </div>
-        <form class="contact-form" action="mailto:cyrustevar7@gmail.com" method="post" enctype="text/plain">
-            <div class="form-group">
-                <label>Your Name</label>
-                <input type="text" name="name" placeholder="Enter your name" required>
+        <section id="hobbies">
+            <h2>My Hobbies</h2>
+            <ul class="grid">
+                <li class="card">Playing Basketball</li>
+                <li class="card">Weightlifting</li>
+                <li class="card">Studying</li>
+                <li class="card">Coding and Programming</li>
+            </ul>
+        </section>
+
+        <section id="goals">
+            <h2>My Goals</h2>
+            <ul class="grid">
+                <li class="card">To become a Software Engineer</li>
+                <li class="card">To make my family proud</li>
+                <li class="card">To build a stable career</li>
+                <li class="card">To help and support my family in the future</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>If you wish to connect or collaborate, feel free to reach out.</p>
+            <div class="card">
+                <p><strong>Name / FB:</strong> Cyrus T. Tevar</p>
+                <p><strong>Email:</strong> <a href="mailto:cyrustevar7@gmail.com">cyrustevar7@gmail.com</a></p>
+                <p><strong>Phone:</strong> 09707896530</p>
+                <p><strong>GitHub:</strong> <a href="https://github.com/CyrusTevar" target="_blank" rel="noopener">github.com/CyrusTevar</a></p>
             </div>
-            <div class="form-group">
-                <label>Your Email</label>
-                <input type="email" name="email" placeholder="Enter your email" required>
-            </div>
-            <div class="form-group">
-                <label>Your Message</label>
-                <textarea name="message" placeholder="Write your message here" required></textarea>
-            </div>
-            <button type="submit" class="btn">Send via Email</button>
-        </form>
-    </section>
+            <form class="card" action="mailto:cyrustevar7@gmail.com" method="post" enctype="text/plain">
+                <label for="name">Your Name</label>
+                <input id="name" type="text" name="name" placeholder="Enter your name" required>
+                <label for="email">Your Email</label>
+                <input id="email" type="email" name="email" placeholder="Enter your email" required>
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+                <button type="submit" class="btn">Send via Email</button>
+            </form>
+        </section>
+    </main>
 
     <footer>
         <p>&copy; 2026 Cyrus T. Tevar. All rights reserved.</p>
-        <p><a href="https://github.com/CyrusTevar/CyrusTevar.github.io" target="_blank">View Source Code on GitHub</a></p>
+        <p><a href="https://github.com/CyrusTevar/CyrusTevar.github.io" target="_blank" rel="noopener">View Source Code on GitHub</a></p>
     </footer>
 
-    <a href="#home" class="back-to-top">↑</a>
+    <a href="#home" class="back-to-top" aria-label="Back to top">↑</a>
 
     <script>
-        const menuToggle = document.querySelector('.menu-toggle');
-        const navLinks = document.querySelector('.nav-links');
-        if (menuToggle) {
-            menuToggle.addEventListener('click', () => {
-                navLinks.classList.toggle('active');
-            });
-        }
-
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    targetElement.scrollIntoView({ behavior: 'smooth' });
-                    if (navLinks) navLinks.classList.remove('active');
-                }
-            });
+        const toggle = document.querySelector('.menu-toggle');
+        const links = document.querySelector('.nav-links');
+        toggle.addEventListener('click', () => {
+            toggle.setAttribute('aria-expanded', links.classList.toggle('active'));
+        });
+        links.addEventListener('click', () => {
+            links.classList.remove('active');
+            toggle.setAttribute('aria-expanded', false);
         });
     </script>
 </body>
     </html>
-    
